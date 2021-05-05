@@ -1,6 +1,4 @@
-## Accessing Data
-
-Data can be found on Box and on M2. 
+Data can be found on M2 and Box. 
 
 #### Data on M2
 
