@@ -16,3 +16,6 @@ for hansard_c20_12192019.csv
 hansard_c20_12192019.tar.gz
 
 hansard_c19_12192019.csv
+
+
+go into the folder and add the rest
