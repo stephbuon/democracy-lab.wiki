@@ -1,6 +1,6 @@
 ### Hansard Versions 
 
-We have multiple versions of the Hansard data 
+We have multiple versions of the Hansard data, including several legacy versions that we keep mostly for documentation and reproducibility purposes. 
 
 our oldest version 
 
