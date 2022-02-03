@@ -34,12 +34,15 @@ module load python/3 # load python/3 for Python or Rscript for R
 python topic_model.py # point to your file
 ```
 
-Type `ctrl` + `c` to exit nano. 
+Type `ctrl` + `x` to exit nano. 
 
 You can submit an sbatch job using the `sbatch` command followed by the name of your SBATCH script. For example: `sbatch <my job>.sbatch`.
 
-#### Custom configuration of SBATCH jobs
+### Custom configuration of SBATCH jobs
+In some cases you may want to configure your SBATCH file so you can allocate additional cores for parallelization or (enter).  
 
+
+To submit an sbatch job
 Submit a Python sbatch file and source a Python script in another file:
 - Instead of python <file name>, run it as python -m <modulename>
 - So if I wanted to run hansardworker.py I would do: python -m hansard.worker
