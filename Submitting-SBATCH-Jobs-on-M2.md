@@ -1,19 +1,29 @@
 In some cases RAs may want to submit an SBATCH job on M2. 
 
-This page answers: What is an SBATCH job? When might I want to submit one? What are the steps for doing so? 
+This page answers: What is an SBATCH job? When might I want to submit an SBATCH job? What are the steps for submitting an SBATCH job? 
 
 You don't need to have a complex understanding of SLURM to submit an SBATCH job. In fact, the purpose of this page is to help you navigate the world of SBATCH submissions without getting into the nitty-gritty. However, if you're interested in the details, see the official SLURM workload Manager [quick start guide](https://slurm.schedmd.com/quickstart.html).
 
 #### What is an SBATCH job? 
 M2 uses a workload manager named "SLURM." SLURM is responsible for making sure that everyone who wants to use M2 is able to request resources. One way to request resources from SLURM is to submit an SBATCH job. 
 
+#### When might I want to submit one?
+
+
+SBATCH jobs are submitted non-interactively, meaning that unlike using JupyterNotebooks or RStudio, once a 
+
+
+
+
+
 
 
 #### What are the steps for doing so? 
+First you will need to create an sbatch file. On M2 you can do this with nano or vim.
 
-You can submit an sbatch job using the `sbatch` command followed by the name of your SBATCH script. For example: `sbatch <my job>.sbatch`.
+To use nano to create and open an sbatch file: `nano <my file>.sbatch`
 
-An SBATCH script should contain information such as: a) the name of the job; b) the name for an out file; c) the compute nodes that the job can run on; d) the amount of memory to be allocated to the job; and e) the names of the modules to be used. If running the job in parallel, the SBATCH job should also contain the amount of cores requested. For more information about submitting multi-threaded jobs, see the [CRC's page](). 
+An SBATCH file should contain information such as: a) the name of the job; b) the name for an out file (which will serve as a log for print statements, errors, etc.); c) the compute nodes that the job can run on; d) the amount of memory to be allocated to the job; and e) the names of the modules to be used. If running the job in parallel, the SBATCH job should also contain the amount of cores requested. For more information about submitting multi-threaded jobs, see the [CRC's page](). 
 
 Example:
 ```
@@ -28,16 +38,7 @@ module purge # it's a good habit to purge modules before loading one
 module load python/3 # load the module you want to use. Do python/3 for Python, or Rscript for R
 ```
 
-
-
-
-SBATCH jobs are submitted non-interactively, meaning that unlike using JupyterNotebooks or RStudio, once a 
-
-
-
-#### When might I want to submit one?
-
-
+You can submit an sbatch job using the `sbatch` command followed by the name of your SBATCH script. For example: `sbatch <my job>.sbatch`.
 
 
 ##### Custom configuration of SBATCH jobs
