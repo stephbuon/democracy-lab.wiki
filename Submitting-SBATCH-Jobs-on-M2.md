@@ -12,13 +12,7 @@ You probably want to submit an SBATCH job if: a) your code is past the troublesh
 
 SBATCH jobs are submitted non-interactively. This means that unlike using JupyterNotebooks or RStudio, once a job begins you won't be able to edit the code. Instead, if you want to revise the code you can cancel your job. You can use `scancel <job ID>` to cancel a single job, or `scancel -u $USER` to cancel all jobs.
 
-
-
-
-
-
-
-#### What are the steps for doing so? 
+#### What are the steps for submitting an SBATCH job? 
 First you will need to create an sbatch file. On M2 you can do this with nano or vim.
 
 To use nano to create and open an sbatch file: `nano <my file>.sbatch`
@@ -35,11 +29,14 @@ Example:
 #SBATCH --exclusive
 
 module purge # it's a good habit to purge modules before loading one
-module load python/3 # load the module you want to use. Do python/3 for Python, or Rscript for R
+module load python/3 # load python/3 for Python or Rscript for R
+
+python topic_model.py # point to your file
 ```
 
-You can submit an sbatch job using the `sbatch` command followed by the name of your SBATCH script. For example: `sbatch <my job>.sbatch`.
+Type `ctrl` + `c` to exit nano. 
 
+You can submit an sbatch job using the `sbatch` command followed by the name of your SBATCH script. For example: `sbatch <my job>.sbatch`.
 
 ##### Custom configuration of SBATCH jobs
 
