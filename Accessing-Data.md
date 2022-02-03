@@ -2,7 +2,7 @@ Data can be found on M2 and Box.
 
 #### Data on M2
 
-> Note: Permissions will neeed to be granted to first time users by SMU's M2 admins. Request permissions by emailing help desk at SMU with HPC in the subject line. 
+> Note: Permissions will neeed to be granted to first time users by SMU's M2 admins. Request permissions by emailing "help desk at SMU" with "HPC" in the subject line. 
 
 We keep several data sets on M2, located at: `/scratch/group/pract-txt-mine/democracy-lab-data`.
 
