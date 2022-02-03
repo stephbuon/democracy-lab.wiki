@@ -34,7 +34,7 @@ module load python/3 # load python/3 for Python or Rscript for R
 python topic_model.py # point to your file
 ```
 
-Type `ctrl` + `x` to exit nano. 
+Type `ctrl` + `x` to exit nano and `ctrl` + `s` to save your work. 
 
 You can submit an sbatch job using the `sbatch` command followed by the name of your SBATCH script. For example: `sbatch <my job>.sbatch`.
 
