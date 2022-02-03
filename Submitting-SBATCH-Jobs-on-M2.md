@@ -5,7 +5,7 @@ This page answers: What is an SBATCH job? When might I want to submit an SBATCH 
 #### What is an SBATCH job? 
 M2 uses a workload manager named "SLURM." SLURM is responsible for making sure that everyone who wants to use M2 is able to request resources. One way to request resources from SLURM is to submit an SBATCH job. 
 
-> Note: You don't need to have a complex understanding of SLURM to submit an SBATCH job. In fact, the purpose of this page is to help you navigate the world of SBATCH submissions without getting into the nitty-gritty. However, if you're interested in the details, see the official SLURM workload Manager [quick start guide](https://slurm.schedmd.com/quickstart.html).
+> Note: You don't need to have a complex understanding of SLURM to submit an SBATCH job. In fact, the purpose of this page is to help you navigate the world of SBATCH submissions without getting into the weeds. However, if you're interested in the details, see the official SLURM workload Manager [quick start guide](https://slurm.schedmd.com/quickstart.html).
 
 #### When might I want to submit one?
 
