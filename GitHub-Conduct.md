@@ -1,4 +1,6 @@
-RAs are asked to work on a branch and follow standard PR practices when merging a branch with the **master** branch. 
+RAs asked to perform good GitHub conduct that encourages collaboration. 
 
-#### Change Branch
-`git checkout -b <branch name>`
+Here's what we mean by good GitHub conduct: 
+
+- RAs are asked to work on their own branch. When ready, RAs can open a PR to merge their branch with the master branch. 
+  To change a branch: `git checkout -b <branch name>`
