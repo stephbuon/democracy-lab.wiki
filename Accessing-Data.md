@@ -1,31 +1,26 @@
-Data can be found on M2 and Box. 
+All data should be stored on Box or on M2. Therefore, files with extensions such as .csv, .tsv, and the like, have been added to the __.gitignore_global__. 
+
+This page talks describes ways to access our data. 
 
 #### Data on M2
 
-> Note: Permissions will neeed to be granted to first time users by SMU's M2 admins. Request permissions by emailing "help desk at SMU" with "HPC" in the subject line. 
+> Note: Permissions will need to be granted to first time users by SMU's M2 admins. Request permissions by emailing "help desk at SMU" with "HPC" in the subject line. 
 
 We keep several data sets on M2, located at: `/scratch/group/pract-txt-mine/democracy-lab-data`.
 
-Running **slink_data.sh** will create symlinks to these data sets (enter). 
-
-#### Hansard Versions
-
-Early pipeline versions of the Hansard data--that is, versions scraped from the original XML files and which have not undergone extra cleaning, are located at: `/scratch/group/pract-txt-mine/data_sets/hansard/`. These versions include TSV files for all of Hansard (1803-2004), and are mostly kept for documentation purposes. 
+Running [slink_data.sh]() will create symlinks to these data sets from the democracy-lab root folder. 
 
 #### Data on Box
 
-Most pipelines have accompanying **api_pull** code for pulling relevant data from the Box API. Pulled data will be stored in the corresponding __data__ folders. Data folders are included in the __.gitignore__, as data should be stored on Box. 
-
-If the pipeline does not have accompanying **api_pull** code, data on Box can be accessed by three different ways:
-
+Data on Box can be accessed by three different ways:
 - manually downloading files from Box; 
 - setting up [BoxSync](https://support.box.com/hc/en-us/articles/360043697194-Installing-Box-Sync), a client that enables users to mirror cloud files on a local computer;
 - setting up a [Box dev app](https://smu.app.box.com/developers/console) that pulls data from Box's API.
 
-1.Manually Downloading Data
-This one is intuitive. Download the data from Box and place them in the **data** folder created by **first_time_set_ip**.
+##### 1.Manually Downloading Data From [SMU Box](https://smu.app.box.com)
+Data can be manually downloaded from Box. If you are
 
-2.BoxSync
+##### 2.BoxSync
 
 BoxSync requires (enter). 
 
@@ -72,3 +67,7 @@ file_content = client.file(file_id=file_id).content()
 
 df = pd.read_csv(io.StringIO(file_content.decode('utf-8')), sep=',(?=")', quoting=csv.QUOTE_ALL, error_bad_lines=False, header=None)   
 ```
+
+#### Hansard Versions
+
+Early versions of the Hansard data--that is, versions scraped from the original XML files and which have not undergone extra cleaning--are located at: `/scratch/group/pract-txt-mine/data_sets/hansard/`. These versions include .tsv files for all of Hansard (1803-2004), and are mostly kept for documentation purposes. 
