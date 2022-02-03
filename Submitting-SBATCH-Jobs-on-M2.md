@@ -8,9 +8,9 @@ M2 uses a workload manager named "SLURM." SLURM is responsible for making sure t
 > Note: You don't need to have a complex understanding of SLURM to submit an SBATCH job. In fact, the purpose of this page is to help you navigate the world of SBATCH submissions without getting into the weeds. However, if you're interested in the details, see the official SLURM workload Manager [quick start guide](https://slurm.schedmd.com/quickstart.html).
 
 ### When might I want to submit an SBATCH job?
-You probably want to submit an SBATCH job if: a) your code is past the troubleshooting stage; b) you are requesting a lot of resources; c) you expect your code to run for multiple hours. In this last example, running a job for several hours can be unstable if you are using an interactive portal of just running the job over terminal. An Internet outage can break your connection. 
+You probably want to submit an SBATCH job if: a) your code is past the troubleshooting stage; b) you are requesting a lot of resources; c) you expect your code to run for multiple hours. In this last example, running a job for several hours can be unstable if you are using an interactive portal or running code via terminal. An Internet outage can break your connection. 
 
-SBATCH jobs are submitted non-interactively. This means that unlike using JupyterNotebooks or RStudio, once a job begins you won't be able to edit the code. Instead, if you want to revise the code you can cancel your job. You can use `scancel <job ID>` to cancel a single job, or `scancel -u $USER` to cancel all jobs.
+> Note: We recommend submitting a job after your code is past the troubleshooting stage because SBATCH jobs are non-interactive. This means that unlike when using JupyterNotebooks or RStudio, once a job begins you won't be able to edit the code. Instead, if you want to revise the code you can cancel your job. You can use `scancel <job ID>` to cancel a single job, or `scancel -u $USER` to cancel all jobs.
 
 ### What are the steps for submitting an SBATCH job? 
 First you will need to create an sbatch file. On M2 you can do this with nano or vim.
