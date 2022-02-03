@@ -18,7 +18,7 @@ Data on Box can be accessed by three different ways:
 - setting up a [Box dev app](https://smu.app.box.com/developers/console) that pulls data from Box's API.
 
 ##### 1.Manually Downloading Data From [SMU Box](https://smu.app.box.com)
-Data can be manually downloaded from Box. If you are
+Data can be manually downloaded from [SMU Box](https://smu.app.box.com). Click the downward facing arrow in the top right corner.
 
 ##### 2.BoxSync
 
