@@ -1,1 +1,1 @@
-Deliverables are exported to **data** and **visualizations** folders. RAs are asked to send deliverables to Professor Guldi directly, or to upload them to Box. Both **data** and **visualization** folders are included on the **.gitignore**.
+Deliverables are exported to **data** and **visualizations** folders. RAs are asked to send deliverables to Professor Guldi directly, or to upload them to Box. Both **data** and **visualization** folders are included on the **.gitignore_global**.
