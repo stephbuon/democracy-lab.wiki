@@ -1,6 +1,6 @@
 "Good coding style is like correct punctuation: you can manage without it, butitsuremakesthingseasiertoread." -Hadly Wickham 
 
-Democracy Lab encourages research assistants to practice clean and consistent coding practices for the purpose of ensuring that our code is efficient, easy to read, and easy to share with lab members (including future lab members). 
+Democracy Lab encourages research assistants to practice clean and consistent coding style for the purpose of ensuring that our code is efficient, easy to read, and easy to share with lab members (including future lab members). 
 
 ### Programming in R
 When practical, research assistants are asked to use [tidyverse](https://www.tidyverse.org/) functions and follow Hadley Wickham's [tidyverse style guide](https://style.tidyverse.org/), which has since been forked by Google (with some minor tweaks by the R community). In the event that a tidyverse solution is not readily evident, or is not practical, research assistants may use base R. 
