@@ -14,6 +14,7 @@ TL;DR? Here are some important take-aways:
 - Avoid position-based `switch()` statements (i.e. prefer names).
 - If a function call is too long to fit on a single line, use one line each for the function name, each argument, and the closing `)`
 - Don’t put `;` at the end of a line, and don’t use `;` to put multiple commands on one line.
+- `%>%` should always have a space before it, and should usually be followed by a new line.
 
 > Edits to the style guide: Wickham says: `Only use return() for early returns. Otherwise, rely on R to return the result of the last evaluated expression.` To be express intent, I always like `return()` at the end of a function. Wickham says: "Comments should be in sentence case" -- for our purposes, they can use whatever case. 
 
