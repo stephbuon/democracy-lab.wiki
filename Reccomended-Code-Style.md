@@ -5,11 +5,17 @@ Democracy Lab encourages research assistants to practice clean and consistent co
 ### Programming in R
 When practical, research assistants are asked to use [tidyverse](https://www.tidyverse.org/) functions and follow Hadley Wickham's [tidyverse style guide](https://style.tidyverse.org/), which has since been forked by Google (with some minor tweaks by the R community). In the event that a tidyverse solution is not readily evident, or is not practical, research assistants may use base R. 
 
+TL;DR? Here are some important take-aways: 
+- File names should be meaningful and end in `.R`
+- Variable and function names should use only lowercase letters, numbers, and _. Use underscores (_) -- so called snake case-- to separate words within a name -- not the so called camel case. (Yes: `variable_name` No: `variableName`)
+- Always put a space after a comma, never before (Yes: `[, 2]` No: `x[,1]`, `x[ ,1]`)
+- Do not put spaces inside or outside parentheses for regular function calls. (Yes: `print("hello world")` No: `print ( "hello world" )`
+
 ### Programming in Python
 Research assistant are encouraged to follow [Google's style guide](https://google.github.io/styleguide/pyguide.html) for Python.
 
 TL;DR? Here are some important take-aways: 
-- Python filenames must have a .py extension and must not contain dashes (-).
+- Python filenames must have a `.py` extension and must not contain dashes (-).
 - Prefer small and focused functions.
 - Use the `pylintrc` linter.
 - Use import statements for packages and modules only, not for individual classes or functions.
