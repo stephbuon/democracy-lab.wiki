@@ -44,5 +44,7 @@ class SampleClass:
 
 
 ### Programming in Other Languages 
-(enter). 
+Use Google's Style Guides for: 
+- [C++](https://google.github.io/styleguide/cppguide.html)
+- [C#](https://google.github.io/styleguide/csharp-style.html)
 
