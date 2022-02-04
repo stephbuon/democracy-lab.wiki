@@ -11,6 +11,8 @@ TL;DR? Here are some important take-aways:
 - Use import statements for packages and modules only, not for individual classes or functions.
 - Avoid global variables--assignment to global variables are done when the module is first imported so they have the ability to change module behavior. 
 - Use the "implicit" false if possible (i.e., `if foo:` not `if foo != []:`)
+- Do not terminate your lines with semicolons, and do not use semicolons to put two statements on the same line.
+- Use parentheses only where they are required (i.e. to prioritize something or to assign tuples). 
 
 
 ### Programming in Other Languages 
