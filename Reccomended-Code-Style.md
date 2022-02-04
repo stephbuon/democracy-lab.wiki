@@ -10,6 +10,7 @@ TL;DR? Here are some important take-aways:
 - Variable and function names should use only lowercase letters, numbers, and _. Use underscores (_) -- so called snake case-- to separate words within a name -- not the so called camel case. (Yes: `variable_name` No: `variableName`)
 - Always put a space after a comma, never before (Yes: `[, 2]` No: `x[,1]`, `x[ ,1]`)
 - Do not put spaces inside or outside parentheses for regular function calls. (Yes: `print("hello world")` No: `print ( "hello world" )`
+- Place a space after () used for function arguments (Yes: `function(x) {}` No: `function(x){}`)
 
 ### Programming in Python
 Research assistant are encouraged to follow [Google's style guide](https://google.github.io/styleguide/pyguide.html) for Python.
