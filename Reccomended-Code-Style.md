@@ -12,6 +12,7 @@ TL;DR? Here are some important take-aways:
 - Do not put spaces inside or outside parentheses for regular function calls. (Yes: `print("hello world")` No: `print ( "hello world" )`
 - Place a space after () used for function arguments (Yes: `function(x) {}` No: `function(x){}`)
 - Avoid position-based `switch()` statements (i.e. prefer names).
+- If a function call is too long to fit on a single line, use one line each for the function name, each argument, and the closing `)`
 
 ### Programming in Python
 Research assistant are encouraged to follow [Google's style guide](https://google.github.io/styleguide/pyguide.html) for Python.
