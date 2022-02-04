@@ -15,7 +15,7 @@ TL;DR? Here are some important take-aways:
 - If a function call is too long to fit on a single line, use one line each for the function name, each argument, and the closing `)`
 - Don’t put `;` at the end of a line, and don’t use `;` to put multiple commands on one line.
 
-> An edit to the style guide. Wickham says: `Only use return() for early returns. Otherwise, rely on R to return the result of the last evaluated expression.` To be express intent, I always like `return()` at the end of a function. 
+> Edits to the style guide: Wickham says: `Only use return() for early returns. Otherwise, rely on R to return the result of the last evaluated expression.` To be express intent, I always like `return()` at the end of a function. Wickham says: "Comments should be in sentence case" -- for our purposes, they can use whatever case. 
 
 ### Programming in Python
 Research assistant are encouraged to follow [Google's style guide](https://google.github.io/styleguide/pyguide.html) for Python.
