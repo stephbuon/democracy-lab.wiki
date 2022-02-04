@@ -15,6 +15,8 @@ TL;DR? Here are some important take-aways:
 - Use parentheses only where they are required (i.e. to prioritize something or to assign tuples). 
 - Indent your code blocks with 4 spaces.
 - No whitespace before the open paren/bracket that starts an argument list, indexing or slicing (yes: `print(variable)` no: `print (variable)`)
+- Surround binary operators with a single space on either side for assignment, comparisons, and Booleans (yes: `x == 1` no: `x<1`)
+
 
 
 ### Programming in Other Languages 
