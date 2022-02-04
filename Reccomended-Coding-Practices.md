@@ -42,9 +42,9 @@ class SampleClass:
         """Performs operation blah."""
 ```
 
-
 ### Programming in Other Languages 
-Use Google's Style Guides for: 
+Use Google's style guides for: 
+- [JavaScript](https://google.github.io/styleguide/jsguide.html)
 - [C++](https://google.github.io/styleguide/cppguide.html)
 - [C#](https://google.github.io/styleguide/csharp-style.html)
 
