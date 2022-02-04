@@ -14,6 +14,7 @@ TL;DR? Here are some important take-aways:
 - Do not terminate your lines with semicolons, and do not use semicolons to put two statements on the same line.
 - Use parentheses only where they are required (i.e. to prioritize something or to assign tuples). 
 - Indent your code blocks with 4 spaces.
+- No whitespace before the open paren/bracket that starts an argument list, indexing or slicing (yes: `print(variable)` no: `print (variable)`)
 
 
 ### Programming in Other Languages 
