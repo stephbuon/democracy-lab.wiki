@@ -7,6 +7,7 @@ When practical, research assistants are asked to use [tidyverse](https://www.tid
 Research assistant are encouraged to follow [Google's style guide](https://google.github.io/styleguide/pyguide.html) for Python.
 
 TL;DR? Here are some important take-aways: 
+- Python filenames must have a .py extension and must not contain dashes (-).
 - Use the `pylintrc` linter.
 - Use import statements for packages and modules only, not for individual classes or functions.
 - Avoid global variables--assignment to global variables are done when the module is first imported so they have the ability to change module behavior. 
