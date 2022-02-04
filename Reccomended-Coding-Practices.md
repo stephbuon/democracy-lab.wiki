@@ -1,7 +1,8 @@
-Democracy Lab encourages research assistants to practice clean and consistent coding practices. 
+Democracy Lab encourages research assistants to practice clean and consistent coding practices for the purpose of ensuring that our code is efficient, easy to read, and easy to share with lab members (including future lab members). 
+
 
 #### Programming in R
-Research assistants are asked to use [**tidyverse**](https://www.tidyverse.org/) functions and follow Hadley Wickham's [tidyverse style guide](https://style.tidyverse.org/). In the event that a **tidyverse** solution is not readily evident, research assistants may use base R. Again, this is not reccomended as we strive to produce code that is efficent, easy to read, and easily transferable among different (and future) lab mates. 
+When practical, research assistants are asked to use [**tidyverse**](https://www.tidyverse.org/) functions and follow Hadley Wickham's [tidyverse style guide](https://style.tidyverse.org/), which has since been adopted by Google. In the event that a **tidyverse** solution is not readily evident, research assistants may use base R. 
 
 #### Programming in Python
 Research assistant are expected to use PEP8. 
