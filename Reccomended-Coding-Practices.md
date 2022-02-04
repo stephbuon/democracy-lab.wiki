@@ -13,6 +13,7 @@ TL;DR? Here are some important take-aways:
 - Use the "implicit" false if possible (i.e., `if foo:` not `if foo != []:`)
 - Do not terminate your lines with semicolons, and do not use semicolons to put two statements on the same line.
 - Use parentheses only where they are required (i.e. to prioritize something or to assign tuples). 
+- Indent your code blocks with 4 spaces.
 
 
 ### Programming in Other Languages 
