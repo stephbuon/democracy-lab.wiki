@@ -16,7 +16,29 @@ TL;DR? Here are some important take-aways:
 - Indent your code blocks with 4 spaces.
 - No whitespace before the open paren/bracket that starts an argument list, indexing or slicing (yes: `print(variable)` no: `print (variable)`)
 - Surround binary operators with a single space on either side for assignment, comparisons, and Booleans (yes: `x == 1` no: `x<1`)
+- Imports should be on separate lines (No: `import os, csv`)
+- Classes should have a docstring below the class definition describing the class. 
 
+```
+class SampleClass:
+    """Summary of class here.
+
+    Longer class information....
+    Longer class information....
+
+    Attributes:
+        likes_spam: A boolean indicating if we like SPAM or not.
+        eggs: An integer count of the eggs we have laid.
+    """
+
+    def __init__(self, likes_spam: bool = False):
+        """Inits SampleClass with blah."""
+        self.likes_spam = likes_spam
+        self.eggs = 0
+
+    def public_method(self):
+        """Performs operation blah."""
+```
 
 
 ### Programming in Other Languages 
